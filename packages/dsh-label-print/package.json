@@ -1,0 +1,31 @@
+{
+  "name": "@local/dsh-label-print",
+  "version": "1.5.0",
+  "private": true,
+  "description": "Adds label-print tools that render a fixed label layout and print it through the installed Windows printer driver.",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "verify": "node scripts/verify.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "scripts",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
