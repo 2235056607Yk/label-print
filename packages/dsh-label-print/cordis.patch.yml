@@ -1,0 +1,3 @@
+- insert:
+    - id: label-print
+      name: '@local/dsh-label-print'
