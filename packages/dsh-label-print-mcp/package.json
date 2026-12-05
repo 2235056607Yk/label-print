@@ -1,0 +1,9 @@
+{
+  "name": "@local/dsh-label-print-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local stdio MCP server for label printing on Windows.",
+  "type": "module",
+  "bin": { "dsh-label-print-mcp": "server.js" },
+  "files": ["server.js", "lib", "README.md"]
+}
